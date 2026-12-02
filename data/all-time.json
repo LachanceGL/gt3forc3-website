@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-01T05:56:43Z",
+  "/server1": "2026-12-02T04:20:22Z",
   "/server2": "2026-11-25T21:36:53Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-11-26T23:17:54Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-01T07:00:04Z",
+ "generated": "2026-12-02T04:38:56Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -7642,6 +7642,15 @@
      "recorded": "2026-10-12",
      "session": "results_20260721_204121_practice"
     },
+    "4992307078258241690:5788326778630254727": {
+     "car": "Porsche 911 GT3 RS (992)",
+     "date": "2026-12-01",
+     "lap": "7:32.373",
+     "ms": 452373,
+     "name": "Leo Wright",
+     "recorded": "2026-12-02",
+     "session": "results_20261201_190710_practice"
+    },
     "4995392640835686386:17262386648970220169": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
      "date": "2026-11-10",
@@ -12422,13 +12431,22 @@
      "session": "results_20260805_171219_practice"
     },
     "5259863004724924779:12014214018544492969": {
-     "car": "Ferrari 296 GT3",
-     "date": "2026-11-07",
-     "lap": "6:59.076",
-     "ms": 419076,
+     "car": "Porsche 911 GT3 R Rennsport (992)",
+     "date": "2026-12-01",
+     "lap": "6:51.282",
+     "ms": 411282,
      "name": "Dominik Tronicke",
      "recorded": "2026-11-07",
-     "session": "results_20261107_055424_practice"
+     "session": "results_20261201_075436_practice"
+    },
+    "5260228169354502561:11092261791236420763": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-01",
+     "lap": "7:12.879",
+     "ms": 432879,
+     "name": "andrew loewy",
+     "recorded": "2026-12-02",
+     "session": "results_20261201_190710_practice"
     },
     "5260633719097836573:1201336299779119767": {
      "car": "Ferrari 296 GT3",
