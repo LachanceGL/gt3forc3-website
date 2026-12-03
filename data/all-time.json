@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-02T04:20:22Z",
+  "/server1": "2026-12-03T04:58:37Z",
   "/server2": "2026-11-25T21:36:53Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-11-26T23:17:54Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-02T04:38:56Z",
+ "generated": "2026-12-03T05:12:39Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -5967,6 +5967,15 @@
      "name": "Konstantin Moshko",
      "recorded": "2026-10-27",
      "session": "results_20261027_225309_practice"
+    },
+    "4915450558677575172:4098843098473825935": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-02",
+     "lap": "7:31.791",
+     "ms": 451791,
+     "name": "Sascha Hackelberg",
+     "recorded": "2026-12-03",
+     "session": "results_20261202_233209_practice"
     },
     "4915492598446738047:10406359956250949546": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
@@ -11937,12 +11946,12 @@
     },
     "5231110939745935580:6770434309713754514": {
      "car": "Audi R8 LMS GT3 Evo II",
-     "date": "2026-10-31",
-     "lap": "6:48.249",
-     "ms": 408249,
+     "date": "2026-12-02",
+     "lap": "6:46.734",
+     "ms": 406734,
      "name": "Tom Bo",
      "recorded": "2026-10-31",
-     "session": "results_20261031_215629_practice"
+     "session": "results_20261202_194808_practice"
     },
     "5231510126197997049:3427293081745995442": {
      "car": "Ford Mustang GT3",
