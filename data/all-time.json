@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-04T04:20:47Z",
+  "/server1": "2026-12-04T14:01:32Z",
   "/server2": "2026-11-25T21:36:53Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-11-26T23:17:54Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-04T06:03:39Z",
+ "generated": "2026-12-04T15:01:09Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -3096,6 +3096,15 @@
      "name": "Aca Max",
      "recorded": "2026-10-24",
      "session": "results_20261024_012755_practice"
+    },
+    "4773998509633661520:5390352865234917560": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-04",
+     "lap": "6:52.890",
+     "ms": 412890,
+     "name": "Dylan Francois",
+     "recorded": "2026-12-04",
+     "session": "results_20261204_140132_practice"
     },
     "4774389022642167193:348637084374662563": {
      "car": "BMW M4 GT3 Evo",
