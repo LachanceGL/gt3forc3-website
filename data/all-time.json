@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-03T04:58:37Z",
+  "/server1": "2026-12-04T04:20:47Z",
   "/server2": "2026-11-25T21:36:53Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-11-26T23:17:54Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-03T05:12:39Z",
+ "generated": "2026-12-04T06:03:39Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -189,6 +189,15 @@
      "name": "Daniel Wintersberger",
      "recorded": "2026-10-12",
      "session": "results_20261010_002124_practice"
+    },
+    "4620171888434727545:11234237839546838693": {
+     "car": "Porsche 911 GT3 Cup (992)",
+     "date": "2026-12-03",
+     "lap": "7:23.511",
+     "ms": 443511,
+     "name": "Moj A",
+     "recorded": "2026-12-04",
+     "session": "results_20261203_213554_practice"
     },
     "4620195600612123435:6961255960496686000": {
      "car": "Ferrari 296 GT3",
@@ -7653,12 +7662,12 @@
     },
     "4992307078258241690:5788326778630254727": {
      "car": "Porsche 911 GT3 RS (992)",
-     "date": "2026-12-01",
-     "lap": "7:32.373",
-     "ms": 452373,
+     "date": "2026-12-03",
+     "lap": "7:11.977",
+     "ms": 431977,
      "name": "Leo Wright",
      "recorded": "2026-12-02",
-     "session": "results_20261201_190710_practice"
+     "session": "results_20261203_213554_practice"
     },
     "4995392640835686386:17262386648970220169": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
@@ -8812,6 +8821,15 @@
      "recorded": "2026-10-26",
      "session": "results_20261026_021619_practice"
     },
+    "5058800703368283318:6945029911913745814": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-03",
+     "lap": "6:48.849",
+     "ms": 408849,
+     "name": "Pete James",
+     "recorded": "2026-12-04",
+     "session": "results_20261203_213554_practice"
+    },
     "5058811347465114311:14645064198510373004": {
      "car": "BMW M4 GT3 Evo",
      "date": "2026-11-03",
@@ -9900,6 +9918,15 @@
      "name": "Ricky Bobby",
      "recorded": "2026-10-12",
      "session": "results_20260822_235123_practice"
+    },
+    "5122723194406354602:8824985010070097044": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-03",
+     "lap": "7:01.113",
+     "ms": 421113,
+     "name": "alex moniere",
+     "recorded": "2026-12-04",
+     "session": "results_20261203_232130_practice"
     },
     "5122762784877888512:3877241436662776252": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
@@ -20529,6 +20556,15 @@
      "name": "Ricky Cantrell",
      "recorded": "2026-10-31",
      "session": "results_20261030_231539_practice"
+    },
+    "5722298222288850059:4499940078346020503": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-03",
+     "lap": "7:06.159",
+     "ms": 426159,
+     "name": "Pietro Noto",
+     "recorded": "2026-12-04",
+     "session": "results_20261203_115821_practice"
     },
     "5722664124999966190:1856555769194802350": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
