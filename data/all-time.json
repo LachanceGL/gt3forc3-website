@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-10T20:27:56Z",
+  "/server1": "2026-12-11T16:04:14Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-11T00:20:06Z",
+ "generated": "2026-12-11T16:30:57Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -228,12 +228,12 @@
     },
     "4621869907703029368:1947260843545466793": {
      "car": "Ferrari 296 GT3",
-     "date": "2026-12-10",
-     "lap": "6:39.687",
-     "ms": 399687,
+     "date": "2026-12-11",
+     "lap": "6:36.885",
+     "ms": 396885,
      "name": "Karsten Deschler",
      "recorded": "2026-12-11",
-     "session": "results_20261210_174526_practice"
+     "session": "results_20261211_004653_practice"
     },
     "4621997746795042316:3406564092995802253": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
@@ -4908,12 +4908,12 @@
     },
     "4862050047261476223:16145115968426065567": {
      "car": "Porsche 911 GT3 Cup (992)",
-     "date": "2026-11-25",
-     "lap": "7:05.328",
-     "ms": 425328,
+     "date": "2026-12-11",
+     "lap": "7:04.095",
+     "ms": 424095,
      "name": "Yasu Mimoyato",
      "recorded": "2026-10-12",
-     "session": "results_20261125_155416_practice"
+     "session": "results_20261211_155817_practice"
     },
     "4862267901219524944:11116577008463356553": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
@@ -14815,6 +14815,15 @@
      "recorded": "2026-10-12",
      "session": "results_20261009_004734_practice"
     },
+    "5390250069412602292:13136955344815863222": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-11",
+     "lap": "6:54.777",
+     "ms": 414777,
+     "name": "Tadeusz Fujarski",
+     "recorded": "2026-12-11",
+     "session": "results_20261211_155817_practice"
+    },
     "5391427696106403031:13423390022828057004": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
      "date": "2026-07-12",
@@ -18738,6 +18747,15 @@
      "name": "Sir flexus",
      "recorded": "2026-10-12",
      "session": "results_20260930_231909_practice"
+    },
+    "5603251386903298052:6053341491497558919": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-11",
+     "lap": "6:42.576",
+     "ms": 402576,
+     "name": "Norbert Sparrow",
+     "recorded": "2026-12-11",
+     "session": "results_20261211_155817_practice"
     },
     "5603273208587051761:1409834043496769708": {
      "car": "Ford Mustang GT3",
