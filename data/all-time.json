@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-07T13:30:03Z",
-  "/server2": "2026-11-25T21:36:53Z",
+  "/server1": "2026-12-10T20:27:56Z",
+  "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
-  "/server4": "2026-12-07T10:11:21Z",
+  "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-07T15:40:01Z",
+ "generated": "2026-12-11T00:20:06Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -225,6 +225,15 @@
      "name": "Bert Vaes",
      "recorded": "2026-10-31",
      "session": "results_20261030_231539_practice"
+    },
+    "4621869907703029368:1947260843545466793": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-10",
+     "lap": "6:39.687",
+     "ms": 399687,
+     "name": "Karsten Deschler",
+     "recorded": "2026-12-11",
+     "session": "results_20261210_174526_practice"
     },
     "4621997746795042316:3406564092995802253": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
