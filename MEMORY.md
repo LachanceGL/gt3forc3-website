@@ -254,3 +254,24 @@ one) before shipping, since a regex that silently matches nothing would
 have looked exactly like success here. **Not deployed** — same manual
 Cloudflare deploy story as the `TRACK_KEYWORDS` fix above; this does
 nothing live until the Worker is redeployed by hand.
+
+## 2026-12-13 — tabs renamed to match the Discord cards (Free Roam)
+
+Done from the bot's conversation, at the person's request ("make so text
+names matches inbetween gt3forc3.com leaderboards and discord bots"). Servers
+2-5 run Free Roam now, and the bot's cards are named Quiddelbach, Honerath,
+Barweiler and Adenau.
+
+- Tabs, `displayName` and the Get Verified options use those names, tab type
+  "Free Roam". The Road & Track / H Shifter corner notes are gone, since no
+  two tabs share a name now.
+- Boards and data are unchanged. Headings still say Hot Lap / Race / Touring
+  (that is what the times are) and `updateNote` says where they were set,
+  e.g. "Times set on Spa Francorchamps".
+- New slugs (`#barweiler`, ...). Old ones still open the same board through
+  `formerSlugs`.
+- `serverName` overrides the status line: it came from the newest saved
+  session, which Free Roam never replaces.
+- `workers.js` `TRACK_KEYWORDS` has the new card titles. **The Worker still
+  needs its dashboard deploy**; until then those four tabs show no driver
+  count.

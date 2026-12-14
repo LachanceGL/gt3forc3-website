@@ -296,10 +296,10 @@ export default {
       // here, and LEADERBOARDS' displayName/title in index.html, change.
       const TRACK_KEYWORDS = {
         nordschleife: "EVO Nordschleife – HOT LAP",
-        redbullring: "EVO Nürburgring GP – RACE", // server3 (fr...:60795), was Red Bull Ring
-        lagunaseca: "EVO Spa Francorchamps – HOT LAP", // server4 (ca...:10648), was (guessed) Laguna Seca
-        spa: "EVO Nürburgring – TOURING", // server2 (de8...:60350), was Spa Francorchamps
-        nurburgringtour: "EVO Nürburgring – TOURING (H Shifter)" // server5 (fr...:60785)
+        redbullring: "EVO Honerath – FREE ROAM", // server3 (fr...:60795)
+        lagunaseca: "EVO Barweiler – FREE ROAM", // server4 (ca...:10648)
+        spa: "EVO Quiddelbach – FREE ROAM", // server2 (de8...:60350)
+        nurburgringtour: "EVO Adenau – FREE ROAM" // server5 (fr...:60785)
       };
 
       const serverPlayers = {};
@@ -312,10 +312,9 @@ export default {
           const messages = await messagesRes.json();
           for (const [trackId, keyword] of Object.entries(TRACK_KEYWORDS)) {
             for (const msg of messages) {
-              // endsWith, not includes: "EVO Nürburgring – TOURING" is a
-              // prefix of "EVO Nürburgring – TOURING (H Shifter)"'s title,
-              // so a loose substring match would let the shorter keyword
-              // accidentally match the wrong (nurburgringtour) server.
+              // endsWith, not includes: a keyword that is the start of another
+              // card's title (as "EVO Nürburgring – TOURING" was of the
+              // "(H Shifter)" one) would otherwise match the wrong server.
               const embed = (msg.embeds || []).find(e => (e.title || "").endsWith(keyword));
               if (!embed) continue;
               const text = JSON.stringify(embed);

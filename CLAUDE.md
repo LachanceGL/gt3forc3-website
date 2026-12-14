@@ -58,10 +58,19 @@ Read `docs/ARCHITECTURE.md` for the full request-flow diagram and the
 | id | Host:Port | Currently displays as | Format | Worker prefix | API key env var |
 |---|---|---|---|---|---|
 | 1 | ca.assettohosting.com:10647 | Nordschleife | Hot Lap | `/server1` | `ASSETTO_API_KEY` |
-| 2 | de8.assettohosting.com:60350 | "Nürburgring" (Road & Track Cars) | Touring | `/server2` | `ASSETTO_API_KEY_2` |
-| 3 | fr.assettohosting.com:60795 | "Nürburgring GP" | Race (5 laps) | `/server3` | `ASSETTO_API_KEY_3` |
-| 4 | ca.assettohosting.com:10648 | "Spa Francorchamps" | Hot Lap | `/server4` | `ASSETTO_API_KEY_4` |
-| 5 | fr.assettohosting.com:60785 | "Nürburgring" (H Shifter Road Cars) | Touring | `/server5` | `ASSETTO_API_KEY_5` |
+| 2 | de8.assettohosting.com:60350 | "Quiddelbach" | Free Roam | `/server2` | `ASSETTO_API_KEY_2` |
+| 3 | fr.assettohosting.com:60795 | "Honerath" | Free Roam | `/server3` | `ASSETTO_API_KEY_3` |
+| 4 | ca.assettohosting.com:10648 | "Barweiler" | Free Roam | `/server4` | `ASSETTO_API_KEY_4` |
+| 5 | fr.assettohosting.com:60785 | "Adenau" | Free Roam | `/server5` | `ASSETTO_API_KEY_5` |
+
+**Servers 2-5 run Free Roam on the Eifel map (since about 2026-12-09, and the
+person says it is staying).** Their tabs are named like the Discord bot's
+cards. Free Roam saves no results, so those boards keep the times set before
+the switch: Road & Track (server2), Nürburgring GP (3), Spa (4) and H Shifter
+(5), which each board's badge (`updateNote`) says. Their status line comes
+from `serverName` in `LEADERBOARDS`, since no new session ever replaces the
+old name. The bullets below that describe those tabs by track, and the
+duplicate "Nürburgring" tabs, are history.
 
 **This table has been rewritten more than once as tracks got rebranded —
 trust it over your memory of an earlier version of this file.** As of the

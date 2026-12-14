@@ -2003,32 +2003,24 @@
         Nordschleife
         <span class="leaderboard-tab-type">Hot Lap</span>
       </a>
-      <a class="leaderboard-tab" href="#spa" data-track="lagunaseca">
-        Spa
-        <span class="leaderboard-tab-type">Hot Lap</span>
+      <!-- The next four servers run Free Roam on the Eifel map. Each tab is
+           named like the bot's Discord card for that server; the boards
+           under them keep the times set before the switch. -->
+      <a class="leaderboard-tab" href="#barweiler" data-track="lagunaseca">
+        Barweiler
+        <span class="leaderboard-tab-type">Free Roam</span>
       </a>
-      <!-- Was Red Bull Ring — now repointed to a new server3 leaderboard,
-           rebranded as "Nürburgring GP". Stays red/GT3, same as before. -->
-      <a class="leaderboard-tab" href="#nurburgring-gp" data-track="redbullring">
-        Nürburgring GP
-        <span class="leaderboard-tab-type">Race</span>
+      <a class="leaderboard-tab" href="#honerath" data-track="redbullring">
+        Honerath
+        <span class="leaderboard-tab-type">Free Roam</span>
       </a>
-      <!-- Was Spa Francorchamps — now repointed to a new server2
-           leaderboard, rebranded as a second Nürburgring board (Touring
-           template, same blue theme as the server5 one below). -->
-      <a class="leaderboard-tab leaderboard-tab-tour" href="#nurburgring-road-track" data-track="spa">
-        <span class="leaderboard-tab-corner-note">Road &amp; Track Cars</span>
-        Nürburgring
-        <span class="leaderboard-tab-type">Touring</span>
+      <a class="leaderboard-tab leaderboard-tab-tour" href="#quiddelbach" data-track="spa">
+        Quiddelbach
+        <span class="leaderboard-tab-type">Free Roam</span>
       </a>
-      <!-- Nürburgring Touring leaderboard, on server5 (fr.assettohosting.com:60785
-           / ASSETTO_API_KEY_5 in the Worker). The old server4 slot this
-           used to occupy went to Laguna Seca next, and is now Spa
-           Francorchamps (the "lagunaseca" track id, above). -->
-      <a class="leaderboard-tab leaderboard-tab-tour" href="#nurburgring-h-shifter" data-track="nurburgringtour">
-        <span class="leaderboard-tab-corner-note">H Shifter Road Cars</span>
-        Nürburgring
-        <span class="leaderboard-tab-type">Touring</span>
+      <a class="leaderboard-tab leaderboard-tab-tour" href="#adenau" data-track="nurburgringtour">
+        Adenau
+        <span class="leaderboard-tab-type">Free Roam</span>
       </a>
     </div>
     <div class="leaderboard-server-name" id="leaderboard-server-name">
@@ -2193,10 +2185,10 @@
         <label for="verify-track">For which leaderboard track?</label>
         <select id="verify-track">
           <option value="Nordschleife">Nordschleife</option>
-          <option value="Spa Francorchamps">Spa Francorchamps</option>
-          <option value="Nürburgring GP">Nürburgring GP</option>
-          <option value="Nürburgring — Road & Track Cars">Nürburgring — Road &amp; Track Cars</option>
-          <option value="Nürburgring — H Shifter">Nürburgring — H Shifter</option>
+          <option value="Barweiler">Barweiler</option>
+          <option value="Honerath">Honerath</option>
+          <option value="Quiddelbach">Quiddelbach</option>
+          <option value="Adenau">Adenau</option>
         </select>
       </div>
       <div class="verify-field">
@@ -2844,10 +2836,13 @@
       redbullring: {
         workerPrefix: "/server3",
         shareKey: "1bf0f45b-2bef-469a-a89e-e78a96aaa0bc",
-        displayName: "Nürburgring GP",
-        slug: "nurburgring-gp",
+        displayName: "Honerath",
+        serverName: "[FR] Freeroam // Eifel // Honerath",
+        slug: "honerath",
+        formerSlugs: ["nurburgring-gp"],
         title: "Race",
-        updateNote: "Ranks updated every race",
+        // Free Roam saves no lap times, so this board is what was set before.
+        updateNote: "Times set on Nürburgring GP",
         // Race-type leaderboards get an extra Total Time column, sourced
         // from that race's own results file (time_standings), separately
         // from the public /rows leaderboard which only has best lap.
@@ -2872,10 +2867,12 @@
       lagunaseca: {
         workerPrefix: "/server4",
         shareKey: "ffd7b659-fefd-4c32-bbca-9de24c6e1a13",
-        displayName: "Spa Francorchamps",
-        slug: "spa",
+        displayName: "Barweiler",
+        serverName: "[NA] Freeroam // Eifel // Barweiler",
+        slug: "barweiler",
+        formerSlugs: ["spa"],
         title: "Hot Lap",
-        updateNote: "Ranks updated every new session",
+        updateNote: "Times set on Spa Francorchamps",
         carClassList: GT3_CAR_CLASS_LIST,
         carClassButtonLabel: "GT3 Cars List",
         carClassSubtitle: "GT3 Class",
@@ -2888,10 +2885,12 @@
       nurburgringtour: {
         workerPrefix: "/server5",
         shareKey: "3027ac22-5a4a-4948-a375-40beed0a2bf6",
-        displayName: "Nürburgring",
-        slug: "nurburgring-h-shifter",
+        displayName: "Adenau",
+        serverName: "[FR] Freeroam // Eifel // Adenau",
+        slug: "adenau",
+        formerSlugs: ["nurburgring-h-shifter"],
         title: "Touring",
-        updateNote: "Ranks updated every new session",
+        updateNote: "Times set on Nürburgring (H Shifter cars)",
         themeClass: "leaderboard-tab-tour",
         carClassButtonLabel: "Road Cars List",
         carClassSubtitle: "Manual H Shifter",
@@ -2976,10 +2975,12 @@
       spa: {
         workerPrefix: "/server2",
         shareKey: "31cf25ce-9cbc-4b0c-a074-380d38ce0500",
-        displayName: "Nürburgring",
-        slug: "nurburgring-road-track",
+        displayName: "Quiddelbach",
+        serverName: "[DE] Freeroam // Eifel // Quiddelbach",
+        slug: "quiddelbach",
+        formerSlugs: ["nurburgring-road-track"],
         title: "Touring",
-        updateNote: "Ranks updated every new session",
+        updateNote: "Times set on Nürburgring (Road & Track cars)",
         themeClass: "leaderboard-tab-tour",
         // This board allows nearly the whole car roster, so enumerating it
         // would be a worse answer than stating the single exclusion.
@@ -4146,10 +4147,13 @@
         if (!latestRes.ok) throw new Error("Server returned " + latestRes.status);
         const latest = await latestRes.json();
 
-        if (latest.server_name) {
-          serverNameCache[track] = latest.server_name;
+        // A Free Roam server saves no sessions, so its latest one still
+        // carries the old track's name - those entries set `serverName`.
+        const serverName = config.serverName || latest.server_name;
+        if (serverName) {
+          serverNameCache[track] = serverName;
           if (activeTrack === track) {
-            labelEl.textContent = latest.server_name;
+            labelEl.textContent = serverName;
             liveBadgeEl.classList.remove("offline");
             liveBadgeEl.classList.add("visible");
             liveBadgeEl.innerHTML = '<span class="live-dot"></span>Online';
@@ -4426,17 +4430,19 @@
     // itself, and three ids were kept through a rebrand, so the address bar
     // read #lagunaseca on Spa and #spa on a Nürburgring board.
     //
-    // Old id links still resolve, since those have been shared around —
-    // except where an old id is now somebody else's slug. `spa` is that
-    // case: it was the id of the Nürburgring Road & Track board and is now
-    // the slug of Spa Francorchamps. Slugs are checked first so the name
-    // people read wins; an old #spa bookmark now opens Spa, which is what
-    // the link says.
+    // Old links still resolve, since those have been shared around: first the
+    // slugs a tab had before (`formerSlugs`), then the bare id. That order
+    // matters for #spa, which is both: it was the Spa Francorchamps tab's
+    // slug (now Barweiler) and is the id of the Quiddelbach board. The name
+    // people read wins, so #spa opens the board with the Spa times.
     function trackIdFromHash(hash) {
       const value = (hash || "").replace(/^#/, "").trim().toLowerCase();
       if (!value) return null;
       for (const [id, cfg] of Object.entries(LEADERBOARDS)) {
         if (cfg.slug === value) return id;
+      }
+      for (const [id, cfg] of Object.entries(LEADERBOARDS)) {
+        if (cfg.formerSlugs?.includes(value)) return id;
       }
       return LEADERBOARDS[value] ? value : null;
     }
