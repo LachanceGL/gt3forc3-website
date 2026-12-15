@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-14T03:31:36Z",
+  "/server1": "2026-12-15T01:40:15Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-14T06:30:31Z",
+ "generated": "2026-12-15T03:46:52Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -4708,6 +4708,15 @@
      "recorded": "2026-10-12",
      "session": "results_20260920_221810_practice"
     },
+    "4850560865261256275:4686082631710435740": {
+     "car": "Ford Mustang GT3",
+     "date": "2026-12-14",
+     "lap": "6:56.682",
+     "ms": 416682,
+     "name": "jimmy lussier",
+     "recorded": "2026-12-15",
+     "session": "results_20261214_231438_practice"
+    },
     "4850619724740068505:17701176003779196800": {
      "car": "BMW M4 GT3 Evo",
      "date": "2026-09-05",
@@ -6291,6 +6300,15 @@
      "name": "Ronny Engelmann",
      "recorded": "2026-11-06",
      "session": "results_20261106_002751_practice"
+    },
+    "4921096092746487292:2443499997985736612": {
+     "car": "Porsche 911 GT3 Cup (992)",
+     "date": "2026-12-14",
+     "lap": "7:05.241",
+     "ms": 425241,
+     "name": "Levente Gulácsi",
+     "recorded": "2026-12-15",
+     "session": "results_20261214_211421_practice"
     },
     "4921838604788245929:11382796777953434814": {
      "car": "BMW M4 GT3 Evo",
@@ -10683,6 +10701,15 @@
      "name": "Stephane Vicqueray",
      "recorded": "2026-10-12",
      "session": "results_20260817_193122_practice"
+    },
+    "5146923045583837186:1106239996443036296": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-14",
+     "lap": "6:47.040",
+     "ms": 407040,
+     "name": "Biniou Hamoto",
+     "recorded": "2026-12-15",
+     "session": "results_20261214_211421_practice"
     },
     "5147297291787171029:9477267010351865503": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
