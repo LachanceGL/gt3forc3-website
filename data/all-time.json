@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-16T00:03:38Z",
+  "/server1": "2026-12-16T21:42:41Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-16T00:31:10Z",
+ "generated": "2026-12-16T21:49:32Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -4404,12 +4404,12 @@
     },
     "4834640453215545657:5901522893204560062": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
-     "date": "2026-11-04",
-     "lap": "6:35.490",
-     "ms": 395490,
+     "date": "2026-12-16",
+     "lap": "6:34.446",
+     "ms": 394446,
      "name": "Paul Richardson VR GUY",
      "recorded": "2026-10-12",
-     "session": "results_20261104_000741_practice"
+     "session": "results_20261216_205901_practice"
     },
     "4835401475012896122:5228154464764337794": {
      "car": "Ferrari 296 GT3",
@@ -12942,6 +12942,15 @@
      "name": "Jonas Jardim",
      "recorded": "2026-10-26",
      "session": "results_20261026_021619_practice"
+    },
+    "5271810137127152464:8615926934955705004": {
+     "car": "BMW M4 GT3 Evo",
+     "date": "2026-12-16",
+     "lap": "6:43.251",
+     "ms": 403251,
+     "name": "John Glps",
+     "recorded": "2026-12-16",
+     "session": "results_20261216_205901_practice"
     },
     "5271907166579964993:4365047642046495361": {
      "car": "Ford Mustang GT3",
