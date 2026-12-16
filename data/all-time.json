@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-15T01:40:15Z",
+  "/server1": "2026-12-16T00:03:38Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-15T03:46:52Z",
+ "generated": "2026-12-16T00:31:10Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -1638,6 +1638,15 @@
      "name": "ut Taygan",
      "recorded": "2026-11-09",
      "session": "results_20261115_225701_practice"
+    },
+    "4692565986685803332:4135362925270865824": {
+     "car": "Porsche 911 GT3 R Rennsport (992)",
+     "date": "2026-12-15",
+     "lap": "7:11.748",
+     "ms": 431748,
+     "name": "Blackyy ladd",
+     "recorded": "2026-12-16",
+     "session": "results_20261215_201745_practice"
     },
     "4692666801387823638:18118794744915015336": {
      "car": "Ferrari 296 GT3",
@@ -6777,6 +6786,15 @@
      "name": "Romz _",
      "recorded": "2026-10-12",
      "session": "results_20260926_020329_practice"
+    },
+    "4940107831911734388:13048266306745040777": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-15",
+     "lap": "6:46.569",
+     "ms": 406569,
+     "name": "shane mc namara",
+     "recorded": "2026-12-16",
+     "session": "results_20261215_201745_practice"
     },
     "4940156493417669918:4561874842736674979": {
      "car": "BMW M4 GT3 Evo",
@@ -21441,12 +21459,12 @@
     },
     "5739713248767609515:11989337202601031318": {
      "car": "Ferrari 296 GT3",
-     "date": "2026-10-30",
-     "lap": "6:40.671",
-     "ms": 400671,
+     "date": "2026-12-15",
+     "lap": "6:35.001",
+     "ms": 395001,
      "name": "João Cavaca",
      "recorded": "2026-10-12",
-     "session": "results_20261030_231539_practice"
+     "session": "results_20261215_222727_practice"
     },
     "5740262187720658655:6789786107288211389": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
