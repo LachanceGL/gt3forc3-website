@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-16T21:42:41Z",
+  "/server1": "2026-12-17T23:57:09Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-16T21:49:32Z",
+ "generated": "2026-12-18T01:31:05Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -3144,12 +3144,12 @@
     },
     "4773998509633661520:5390352865234917560": {
      "car": "BMW M4 GT3 Evo",
-     "date": "2026-12-13",
-     "lap": "6:43.228",
-     "ms": 403228,
+     "date": "2026-12-17",
+     "lap": "6:39.660",
+     "ms": 399660,
      "name": "Dylan Francois",
      "recorded": "2026-12-04",
-     "session": "results_20261213_221603_practice"
+     "session": "results_20261217_224553_practice"
     },
     "4774389022642167193:348637084374662563": {
      "car": "BMW M4 GT3 Evo",
@@ -14886,6 +14886,15 @@
      "name": "C D",
      "recorded": "2026-10-12",
      "session": "results_20260731_043340_practice"
+    },
+    "5383711970617055407:3795592620104061111": {
+     "car": "Porsche 911 GT3 R Rennsport (992)",
+     "date": "2026-12-17",
+     "lap": "7:05.832",
+     "ms": 425832,
+     "name": "Ivan ZAGHIS",
+     "recorded": "2026-12-18",
+     "session": "results_20261217_224553_practice"
     },
     "5384203393701738302:16180796570328173724": {
      "car": "Porsche 911 GT3 R Rennsport (992)",
