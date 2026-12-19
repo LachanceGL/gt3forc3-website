@@ -1,12 +1,12 @@
 {
  "cursors": {
-  "/server1": "2026-12-17T23:57:09Z",
+  "/server1": "2026-12-19T00:27:33Z",
   "/server2": "2026-12-08T13:05:19Z",
   "/server3": "2026-11-25T21:20:55Z",
   "/server4": "2026-12-07T16:01:39Z",
   "/server5": "2026-11-29T20:34:52Z"
  },
- "generated": "2026-12-18T01:31:05Z",
+ "generated": "2026-12-19T00:39:18Z",
  "tracks": {
   "/server1|Nurburgring|Nordschleife": {
    "drivers": {
@@ -12945,12 +12945,12 @@
     },
     "5271810137127152464:8615926934955705004": {
      "car": "BMW M4 GT3 Evo",
-     "date": "2026-12-16",
-     "lap": "6:43.251",
-     "ms": 403251,
+     "date": "2026-12-18",
+     "lap": "6:43.200",
+     "ms": 403200,
      "name": "John Glps",
      "recorded": "2026-12-16",
-     "session": "results_20261216_205901_practice"
+     "session": "results_20261218_223958_practice"
     },
     "5271907166579964993:4365047642046495361": {
      "car": "Ford Mustang GT3",
@@ -14393,13 +14393,13 @@
      "session": "results_20260914_011658_practice"
     },
     "5353720498719060674:2454117825897702029": {
-     "car": "Audi R8 LMS GT3 Evo II",
-     "date": "2026-08-26",
-     "lap": "6:59.367",
-     "ms": 419367,
+     "car": "Porsche 911 GT3 R Rennsport (992)",
+     "date": "2026-12-18",
+     "lap": "6:56.967",
+     "ms": 416967,
      "name": "ACTK Alesi",
      "recorded": "2026-10-12",
-     "session": "results_20260826_232037_practice"
+     "session": "results_20261218_223958_practice"
     },
     "5355308874711304829:14754525708700592283": {
      "car": "Audi R8 LMS GT3 Evo II",
@@ -18226,6 +18226,15 @@
      "recorded": "2026-10-12",
      "session": "results_20261010_222027_practice"
     },
+    "5557309143820370089:13762129177631711653": {
+     "car": "Ferrari 296 GT3",
+     "date": "2026-12-18",
+     "lap": "7:29.400",
+     "ms": 449400,
+     "name": "Leonardo Tre",
+     "recorded": "2026-12-19",
+     "session": "results_20261218_223958_practice"
+    },
     "5558054969336986532:16117043915663104429": {
      "car": "Ford Mustang GT3",
      "date": "2026-08-30",
@@ -18882,6 +18891,15 @@
      "name": "Guilherme de Paula",
      "recorded": "2026-10-12",
      "session": "results_20261011_194833_practice"
+    },
+    "5594969471884908991:14966904867250584729": {
+     "car": "Porsche 911 GT3 R Rennsport (992)",
+     "date": "2026-12-18",
+     "lap": "7:22.887",
+     "ms": 442887,
+     "name": "Sami Lerto",
+     "recorded": "2026-12-19",
+     "session": "results_20261218_223958_practice"
     },
     "5595554933911148563:111762366594341016": {
      "car": "BMW M4 GT3 Evo",
